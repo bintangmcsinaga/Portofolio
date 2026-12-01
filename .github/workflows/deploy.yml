@@ -30,5 +30,4 @@ jobs:
         with:
           context: .
           push: true
-          tags: |
-            $bintangsinaga/portofolio-bintang:latest
+          tags: bintangsinaga/portofolio-bintang:latest
